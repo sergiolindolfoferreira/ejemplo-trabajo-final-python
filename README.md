@@ -17,6 +17,7 @@ ejemplo; **no es el trabajo real de la asignatura**.
 | [datos/generar_datos.py](datos/generar_datos.py) | Script que genera esos datos (semilla fija). |
 | [tests/](tests/test_prestamos_utils.py) | Pruebas automáticas de las funciones. |
 | [PROMPTS.md](PROMPTS.md) | Los mensajes que se le escribieron a Claude para hacerlo. |
+| [GUIA.md](GUIA.md) | Guía paso a paso: cuentas, instalación, cómo pedir el trabajo y cómo publicarlo. |
 
 ## Cómo ejecutarlo
 

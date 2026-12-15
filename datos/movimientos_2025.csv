@@ -1,0 +1,271 @@
+fecha,concepto,categoria,importe
+2025-01-01,Alquiler,Vivienda,-850.0
+2025-01-03,Abono transporte,Transporte,-54.6
+2025-01-04,Cine y eventos,Ocio,-40.97
+2025-01-05,Internet y móvil,Suministros,-49.9
+2025-01-05,Restaurante,Ocio,-51.0
+2025-01-06,Supermercado,Alimentación,-117.8
+2025-01-08,Farmacia,Salud,-38.35
+2025-01-09,Supermercado,Alimentación,-54.57
+2025-01-10,Electricidad,Suministros,-114.86
+2025-01-10,Supermercado,Alimentación,-92.45
+2025-01-12,Plataforma de series,Suscripciones,-12.99
+2025-01-12,Supermercado,Alimentación,-105.31
+2025-01-14,Restaurante,Ocio,-21.6
+2025-01-15,Música en streaming,Suscripciones,-9.99
+2025-01-15,Supermercado,Alimentación,-113.16
+2025-01-16,Restaurante,Ocio,-30.06
+2025-01-19,Gasolina,Transporte,-54.89
+2025-01-20,Supermercado,Alimentación,-117.94
+2025-01-20,Supermercado,Alimentación,-68.11
+2025-01-25,Supermercado,Alimentación,-48.04
+2025-01-26,Supermercado,Alimentación,-41.56
+2025-01-28,Nómina,Ingresos,2450.0
+2025-01-28,Restaurante,Ocio,-34.44
+2025-02-01,Alquiler,Vivienda,-850.0
+2025-02-03,Abono transporte,Transporte,-54.6
+2025-02-04,Supermercado,Alimentación,-100.11
+2025-02-05,Internet y móvil,Suministros,-49.9
+2025-02-09,Cine y eventos,Ocio,-28.83
+2025-02-10,Electricidad,Suministros,-113.16
+2025-02-10,Restaurante,Ocio,-46.15
+2025-02-12,Plataforma de series,Suscripciones,-12.99
+2025-02-14,Gasolina,Transporte,-49.68
+2025-02-14,Supermercado,Alimentación,-60.6
+2025-02-15,Música en streaming,Suscripciones,-9.99
+2025-02-18,Agua,Suministros,-37.12
+2025-02-18,Supermercado,Alimentación,-107.42
+2025-02-22,Supermercado,Alimentación,-79.0
+2025-02-23,Restaurante,Ocio,-50.09
+2025-02-23,Supermercado,Alimentación,-83.76
+2025-02-24,Supermercado,Alimentación,-66.55
+2025-02-25,Supermercado,Alimentación,-58.62
+2025-02-26,Farmacia,Salud,-30.82
+2025-02-27,Restaurante,Ocio,-32.47
+2025-02-28,Cine y eventos,Ocio,-43.91
+2025-02-28,Nómina,Ingresos,2450.0
+2025-03-01,Alquiler,Vivienda,-850.0
+2025-03-02,Restaurante,Ocio,-22.82
+2025-03-03,Abono transporte,Transporte,-54.6
+2025-03-05,Internet y móvil,Suministros,-49.9
+2025-03-05,Supermercado,Alimentación,-61.79
+2025-03-09,Supermercado,Alimentación,-106.23
+2025-03-10,Electricidad,Suministros,-73.84
+2025-03-12,Cine y eventos,Ocio,-23.82
+2025-03-12,Plataforma de series,Suscripciones,-12.99
+2025-03-14,Dentista,Salud,-180.0
+2025-03-15,Música en streaming,Suscripciones,-9.99
+2025-03-15,Supermercado,Alimentación,-90.92
+2025-03-19,Supermercado,Alimentación,-44.33
+2025-03-21,Supermercado,Alimentación,-82.42
+2025-03-24,Supermercado,Alimentación,-89.18
+2025-03-28,Nómina,Ingresos,2450.0
+2025-03-29,Supermercado,Alimentación,-69.0
+2025-03-30,Supermercado,Alimentación,-67.88
+2025-03-31,Restaurante,Ocio,-65.04
+2025-03-31,Supermercado,Alimentación,-116.2
+2025-04-01,Alquiler,Vivienda,-850.0
+2025-04-02,Supermercado,Alimentación,-51.2
+2025-04-03,Abono transporte,Transporte,-54.6
+2025-04-05,Internet y móvil,Suministros,-49.9
+2025-04-06,Supermercado,Alimentación,-40.27
+2025-04-07,Supermercado,Alimentación,-82.02
+2025-04-08,Cine y eventos,Ocio,-17.63
+2025-04-08,Supermercado,Alimentación,-92.6
+2025-04-10,Electricidad,Suministros,-58.95
+2025-04-11,Supermercado,Alimentación,-58.78
+2025-04-12,Plataforma de series,Suscripciones,-12.99
+2025-04-12,Supermercado,Alimentación,-71.51
+2025-04-13,Cine y eventos,Ocio,-12.73
+2025-04-15,Música en streaming,Suscripciones,-9.99
+2025-04-15,Restaurante,Ocio,-35.97
+2025-04-17,Escapada de Semana Santa,Viajes,-420.0
+2025-04-17,Restaurante,Ocio,-25.13
+2025-04-18,Agua,Suministros,-36.96
+2025-04-19,Supermercado,Alimentación,-91.19
+2025-04-24,Supermercado,Alimentación,-100.79
+2025-04-28,Nómina,Ingresos,2450.0
+2025-04-30,Restaurante,Ocio,-64.95
+2025-04-30,Supermercado,Alimentación,-115.29
+2025-05-01,Alquiler,Vivienda,-850.0
+2025-05-03,Abono transporte,Transporte,-54.6
+2025-05-03,Cine y eventos,Ocio,-17.78
+2025-05-05,Internet y móvil,Suministros,-49.9
+2025-05-06,Restaurante,Ocio,-32.8
+2025-05-08,Supermercado,Alimentación,-73.26
+2025-05-09,Supermercado,Alimentación,-90.64
+2025-05-10,Electricidad,Suministros,-69.42
+2025-05-10,Supermercado,Alimentación,-97.18
+2025-05-11,Supermercado,Alimentación,-65.44
+2025-05-12,Plataforma de series,Suscripciones,-12.99
+2025-05-12,Supermercado,Alimentación,-86.21
+2025-05-15,Música en streaming,Suscripciones,-9.99
+2025-05-20,Restaurante,Ocio,-44.24
+2025-05-21,Restaurante,Ocio,-49.75
+2025-05-21,Supermercado,Alimentación,-35.76
+2025-05-26,Restaurante,Ocio,-47.38
+2025-05-28,Nómina,Ingresos,2450.0
+2025-06-01,Alquiler,Vivienda,-850.0
+2025-06-02,Cine y eventos,Ocio,-16.22
+2025-06-02,Restaurante,Ocio,-67.11
+2025-06-03,Abono transporte,Transporte,-54.6
+2025-06-03,Supermercado,Alimentación,-62.2
+2025-06-05,Internet y móvil,Suministros,-49.9
+2025-06-05,Supermercado,Alimentación,-53.28
+2025-06-06,Restaurante,Ocio,-38.04
+2025-06-10,Electricidad,Suministros,-64.23
+2025-06-10,Supermercado,Alimentación,-69.67
+2025-06-11,Supermercado,Alimentación,-87.56
+2025-06-12,Plataforma de series,Suscripciones,-12.99
+2025-06-12,Restaurante,Ocio,-19.26
+2025-06-15,Música en streaming,Suscripciones,-9.99
+2025-06-16,Supermercado,Alimentación,-65.15
+2025-06-16,Supermercado,Alimentación,-119.75
+2025-06-17,Cine y eventos,Ocio,-43.5
+2025-06-18,Agua,Suministros,-34.59
+2025-06-19,Supermercado,Alimentación,-51.29
+2025-06-20,Paga extra,Ingresos,2450.0
+2025-06-27,Supermercado,Alimentación,-68.39
+2025-06-28,Nómina,Ingresos,2450.0
+2025-06-29,Cine y eventos,Ocio,-33.27
+2025-06-29,Supermercado,Alimentación,-85.05
+2025-07-01,Alquiler,Vivienda,-850.0
+2025-07-03,Abono transporte,Transporte,-54.6
+2025-07-04,Supermercado,Alimentación,-60.83
+2025-07-05,Internet y móvil,Suministros,-49.9
+2025-07-06,Supermercado,Alimentación,-63.06
+2025-07-07,Restaurante,Ocio,-61.71
+2025-07-07,Restaurante,Ocio,-33.67
+2025-07-08,Restaurante,Ocio,-57.94
+2025-07-10,Electricidad,Suministros,-107.14
+2025-07-12,Gasolina,Transporte,-53.5
+2025-07-12,Plataforma de series,Suscripciones,-12.99
+2025-07-13,Supermercado,Alimentación,-39.91
+2025-07-14,Cine y eventos,Ocio,-16.73
+2025-07-14,Supermercado,Alimentación,-90.75
+2025-07-15,Farmacia,Salud,-26.66
+2025-07-15,Música en streaming,Suscripciones,-9.99
+2025-07-20,Supermercado,Alimentación,-82.95
+2025-07-22,Supermercado,Alimentación,-95.06
+2025-07-25,Supermercado,Alimentación,-75.25
+2025-07-28,Nómina,Ingresos,2450.0
+2025-07-28,Restaurante,Ocio,-33.64
+2025-07-29,Restaurante,Ocio,-43.82
+2025-07-30,Supermercado,Alimentación,-61.72
+2025-08-01,Alquiler,Vivienda,-850.0
+2025-08-02,Restaurante,Ocio,-18.91
+2025-08-03,Abono transporte,Transporte,-54.6
+2025-08-03,Farmacia,Salud,-33.05
+2025-08-03,Restaurante,Ocio,-57.89
+2025-08-04,Restaurante,Ocio,-74.81
+2025-08-04,Vacaciones de verano,Viajes,-1350.0
+2025-08-05,Cine y eventos,Ocio,-29.58
+2025-08-05,Internet y móvil,Suministros,-49.9
+2025-08-05,Restaurante,Ocio,-42.21
+2025-08-06,Supermercado,Alimentación,-63.45
+2025-08-06,Supermercado,Alimentación,-44.31
+2025-08-09,Supermercado,Alimentación,-42.6
+2025-08-10,Electricidad,Suministros,-103.38
+2025-08-10,Restaurante,Ocio,-19.8
+2025-08-11,Supermercado,Alimentación,-87.58
+2025-08-12,Plataforma de series,Suscripciones,-12.99
+2025-08-15,Música en streaming,Suscripciones,-9.99
+2025-08-15,Supermercado,Alimentación,-46.06
+2025-08-18,Agua,Suministros,-34.46
+2025-08-19,Cine y eventos,Ocio,-41.5
+2025-08-19,Supermercado,Alimentación,-57.4
+2025-08-23,Supermercado,Alimentación,-44.79
+2025-08-24,Supermercado,Alimentación,-93.79
+2025-08-28,Cine y eventos,Ocio,-34.67
+2025-08-28,Nómina,Ingresos,2450.0
+2025-08-31,Supermercado,Alimentación,-116.3
+2025-09-01,Alquiler,Vivienda,-850.0
+2025-09-01,Restaurante,Ocio,-33.17
+2025-09-03,Abono transporte,Transporte,-54.6
+2025-09-05,Internet y móvil,Suministros,-49.9
+2025-09-05,Supermercado,Alimentación,-40.76
+2025-09-05,Supermercado,Alimentación,-96.73
+2025-09-05,Supermercado,Alimentación,-112.95
+2025-09-09,Matrícula del máster,Formación,-1200.0
+2025-09-10,Electricidad,Suministros,-63.74
+2025-09-12,Plataforma de series,Suscripciones,-12.99
+2025-09-12,Restaurante,Ocio,-74.87
+2025-09-12,Supermercado,Alimentación,-59.09
+2025-09-15,Música en streaming,Suscripciones,-9.99
+2025-09-15,Supermercado,Alimentación,-51.11
+2025-09-16,Restaurante,Ocio,-56.55
+2025-09-19,Supermercado,Alimentación,-74.88
+2025-09-21,Supermercado,Alimentación,-38.81
+2025-09-23,Cine y eventos,Ocio,-36.02
+2025-09-26,Supermercado,Alimentación,-105.52
+2025-09-28,Nómina,Ingresos,2450.0
+2025-09-29,Restaurante,Ocio,-41.34
+2025-09-30,Supermercado,Alimentación,-98.03
+2025-10-01,Alquiler,Vivienda,-850.0
+2025-10-02,Supermercado,Alimentación,-38.61
+2025-10-03,Abono transporte,Transporte,-54.6
+2025-10-03,Supermercado,Alimentación,-76.62
+2025-10-04,Supermercado,Alimentación,-116.45
+2025-10-05,Internet y móvil,Suministros,-49.9
+2025-10-07,Restaurante,Ocio,-45.46
+2025-10-07,Supermercado,Alimentación,-60.22
+2025-10-09,Supermercado,Alimentación,-65.85
+2025-10-10,Electricidad,Suministros,-58.41
+2025-10-12,Plataforma de series,Suscripciones,-12.99
+2025-10-12,Restaurante,Ocio,-42.69
+2025-10-13,Supermercado,Alimentación,-74.31
+2025-10-15,Música en streaming,Suscripciones,-9.99
+2025-10-16,Farmacia,Salud,-33.7
+2025-10-18,Agua,Suministros,-28.09
+2025-10-20,Restaurante,Ocio,-38.0
+2025-10-22,Restaurante,Ocio,-30.41
+2025-10-25,Restaurante,Ocio,-23.91
+2025-10-27,Cine y eventos,Ocio,-43.32
+2025-10-28,Cine y eventos,Ocio,-32.47
+2025-10-28,Nómina,Ingresos,2450.0
+2025-10-29,Supermercado,Alimentación,-110.55
+2025-10-30,Supermercado,Alimentación,-75.11
+2025-11-01,Alquiler,Vivienda,-850.0
+2025-11-01,Cine y eventos,Ocio,-14.34
+2025-11-03,Abono transporte,Transporte,-54.6
+2025-11-04,Restaurante,Ocio,-43.92
+2025-11-04,Supermercado,Alimentación,-78.46
+2025-11-05,Internet y móvil,Suministros,-49.9
+2025-11-06,Supermercado,Alimentación,-84.17
+2025-11-09,Restaurante,Ocio,-29.78
+2025-11-10,Electricidad,Suministros,-73.55
+2025-11-10,Supermercado,Alimentación,-38.49
+2025-11-11,Cine y eventos,Ocio,-37.82
+2025-11-12,Plataforma de series,Suscripciones,-12.99
+2025-11-15,Música en streaming,Suscripciones,-9.99
+2025-11-15,Supermercado,Alimentación,-113.99
+2025-11-16,Restaurante,Ocio,-22.5
+2025-11-18,Supermercado,Alimentación,-46.92
+2025-11-20,Supermercado,Alimentación,-81.61
+2025-11-25,Restaurante,Ocio,-20.44
+2025-11-28,Compras de Black Friday,Compras,-310.0
+2025-11-28,Nómina,Ingresos,2450.0
+2025-12-01,Alquiler,Vivienda,-850.0
+2025-12-03,Abono transporte,Transporte,-54.6
+2025-12-05,Internet y móvil,Suministros,-49.9
+2025-12-06,Cine y eventos,Ocio,-38.36
+2025-12-06,Supermercado,Alimentación,-68.21
+2025-12-10,Electricidad,Suministros,-107.24
+2025-12-12,Plataforma de series,Suscripciones,-12.99
+2025-12-12,Restaurante,Ocio,-40.86
+2025-12-13,Restaurante,Ocio,-65.02
+2025-12-13,Restaurante,Ocio,-56.92
+2025-12-13,Supermercado,Alimentación,-56.99
+2025-12-13,Supermercado,Alimentación,-81.86
+2025-12-15,Música en streaming,Suscripciones,-9.99
+2025-12-16,Supermercado,Alimentación,-95.57
+2025-12-18,Agua,Suministros,-31.2
+2025-12-19,Supermercado,Alimentación,-44.78
+2025-12-20,Gasolina,Transporte,-48.38
+2025-12-20,Paga extra,Ingresos,2450.0
+2025-12-22,Regalos de Navidad,Compras,-280.0
+2025-12-23,Cine y eventos,Ocio,-39.96
+2025-12-24,Supermercado,Alimentación,-80.69
+2025-12-28,Nómina,Ingresos,2450.0
+2025-12-29,Farmacia,Salud,-15.92
+2025-12-31,Supermercado,Alimentación,-73.4
